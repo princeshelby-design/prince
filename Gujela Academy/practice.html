@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice MCQs – Gujela Academy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="practice">
+  <div id="navbar-slot"></div>
+
+  <main class="page-content">
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Practice MCQs</h2>
+          <p>Test your knowledge with course, subject, and chapter-wise MCQs. Your scores are saved to the dashboard.</p>
+        </div>
+
+        <!-- Filter bar -->
+        <div class="practice-controls">
+          <select id="practiceCourse">
+            <option value="">All Courses</option>
+          </select>
+          <select id="practiceSubject">
+            <option value="">All Subjects</option>
+          </select>
+          <select id="practiceChapter">
+            <option value="">All Chapters</option>
+          </select>
+          <button class="btn btn-primary" id="loadQuizBtn">
+            <i class="fas fa-play"></i> Load Questions
+          </button>
+        </div>
+
+        <!-- Info bar (shows active filters + question count) -->
+        <div id="quizInfoBar" class="quiz-info-bar" style="display:none;"></div>
+
+        <!-- Quiz container -->
+        <div class="quiz-container" id="quizContainer">
+          <p style="text-align:center;color:var(--gray-500);padding:20px 0;">
+            Select a course, subject, and chapter, then click <strong>Load Questions</strong> to begin.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-slot"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/sheets.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/courses.js"></script>
+  <script src="js/practice.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
