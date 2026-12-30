@@ -1,14 +1,112 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Gujela Academy</title>
-    <meta http-equiv="refresh"
-    content="0; url=./Gujela%20Academy/index.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gujela Academy – Free Online Learning</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <p>Redirecting to Gujela Academy...</p>
-    <a href="./Gujela%20Academy/index.html">
-        Open Gujela Academy
-    </a>
+<body data-page="home">
+  <div id="navbar-slot"></div>
+
+  <main class="page-content">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="badge">🎓 Free Online Education</span>
+          <h1>Learn Anytime, Anywhere with <span>Gujela Academy</span></h1>
+          <p>Access free video lectures from our YouTube channel, download lecture notes and DPPs, practice MCQs, and track your performance—all in one place.</p>
+          <div class="hero-actions">
+            <a href="courses.html" class="btn btn-primary"><i class="fas fa-book-open"></i> Explore Courses</a>
+            <a href="practice.html" class="btn btn-outline"><i class="fas fa-pencil-alt"></i> Practice MCQs</a>
+          </div>
+          <div class="hero-stats">
+            <div><div class="num">10+</div><div class="label">Courses</div></div>
+            <div><div class="num">500+</div><div class="label">Video Lectures</div></div>
+            <div><div class="num">1000+</div><div class="label">MCQs</div></div>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="course-thumb" style="border-radius:8px;">
+            <i class="fas fa-play-circle"></i>
+          </div>
+          <p style="text-align:center;margin-top:12px;font-size:.9rem;color:var(--gray-500);">
+            <i class="fab fa-youtube" style="color:#ff0000;"></i> Free lectures on YouTube
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK LINKS -->
+    <section class="section" id="quick-links">
+      <div class="container">
+        <div class="section-header">
+          <h2>Explore the Platform</h2>
+          <p>Jump straight to any section with a single click.</p>
+        </div>
+        <div class="home-links-grid">
+          <a href="courses.html" class="home-link-card">
+            <div class="home-link-icon"><i class="fas fa-book-open"></i></div>
+            <h3>Courses</h3>
+            <p>Browse all available courses with video lectures and detailed descriptions.</p>
+            <span class="go">Explore <i class="fas fa-arrow-right"></i></span>
+          </a>
+          <a href="notes.html" class="home-link-card">
+            <div class="home-link-icon"><i class="fas fa-file-alt"></i></div>
+            <h3>Notes &amp; DPPs</h3>
+            <p>Download lecture notes and daily practice problems for every topic.</p>
+            <span class="go">Download <i class="fas fa-arrow-right"></i></span>
+          </a>
+          <a href="practice.html" class="home-link-card">
+            <div class="home-link-icon"><i class="fas fa-pencil-alt"></i></div>
+            <h3>Practice MCQs</h3>
+            <p>Test yourself with course-wise and subject-wise multiple choice questions.</p>
+            <span class="go">Start <i class="fas fa-arrow-right"></i></span>
+          </a>
+          <a href="schedule.html" class="home-link-card">
+            <div class="home-link-icon"><i class="fas fa-calendar-alt"></i></div>
+            <h3>Live Schedule</h3>
+            <p>See upcoming and completed live sessions, organised by course.</p>
+            <span class="go">View <i class="fas fa-arrow-right"></i></span>
+          </a>
+          <a href="dashboard.html" class="home-link-card">
+            <div class="home-link-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Dashboard</h3>
+            <p>Track your quiz performance with accuracy stats and attempt history.</p>
+            <span class="go">Track <i class="fas fa-arrow-right"></i></span>
+          </a>
+          <a href="about.html" class="home-link-card">
+            <div class="home-link-icon"><i class="fas fa-info-circle"></i></div>
+            <h3>About Us</h3>
+            <p>Learn about Gujela Academy, our mission, and the teacher behind it.</p>
+            <span class="go">Read <i class="fas fa-arrow-right"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED COURSES -->
+    <section class="section" id="featured-courses">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Courses</h2>
+          <p>A quick preview of what you'll learn.</p>
+        </div>
+        <div class="courses-grid" id="coursesGrid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-slot"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/sheets.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/courses.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
